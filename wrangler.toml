@@ -1,0 +1,11 @@
+name = "bot-analys"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[ai]
+binding = "AI"
+
+# Секреты задаются командами (не хранить в репозитории):
+#   npx wrangler secret put BOT_TOKEN
+#   npx wrangler secret put WEBHOOK_SECRET
+# Для локальной разработки — файл .dev.vars (см. .dev.vars.example)
