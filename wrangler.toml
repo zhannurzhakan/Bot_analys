@@ -5,6 +5,16 @@ compatibility_date = "2025-01-01"
 [ai]
 binding = "AI"
 
+# Cloudflare Images (бесплатный тариф): накладывает орнамент на открытки
+[images]
+binding = "IMAGES"
+
+# PNG орнамента вшиваются в воркер
+[[rules]]
+type = "Data"
+globs = ["**/*.png"]
+fallthrough = true
+
 # Секреты задаются командами (не хранить в репозитории):
 #   npx wrangler secret put BOT_TOKEN
 #   npx wrangler secret put WEBHOOK_SECRET
